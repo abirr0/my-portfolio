@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: md-abir-hossain-portfolio
+    name: abir-hossain
     runtime: static
     buildCommand: ""
     staticPublishPath: .
