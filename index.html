@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Md Abir Hossain — Portfolio</title>
+<meta name="description" content="Md Abir Hossain — CSE Undergraduate, C/C++/Python Developer" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Icon sets: Devicon (language logos) + Font Awesome (social/contact logos) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.15.1/devicon.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+<style>
+  html { font-size: 18px; }
+</style>
+</head>
+<body>
+
+<!-- Custom animated cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-bracket">&lt;</span>Abir<span class="nav-logo-bracket">/&gt;</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-nav>home</a>
+      <a href="#about" class="nav-link" data-nav>about</a>
+      <a href="#skills" class="nav-link" data-nav>skills</a>
+      <a href="#projects" class="nav-link" data-nav>projects</a>
+      <a href="#contact" class="nav-link" data-nav>contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+
+    <div class="hero-inner">
+
+      <!-- Left: editor-style intro -->
+      <div class="hero-left" data-reveal>
+        <div class="editor-window">
+          <div class="editor-titlebar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="editor-filename">intro.js</span>
+          </div>
+          <div class="editor-body">
+            <p class="code-line"><span class="ln">1</span><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> <span class="tok-punc">{</span></p>
+            <p class="code-line"><span class="ln">2</span>&nbsp;&nbsp;<span class="tok-prop">name:</span> <span class="tok-str">"Md Abir Hossain"</span>,</p>
+            <p class="code-line"><span class="ln">3</span>&nbsp;&nbsp;<span class="tok-prop">role:</span> <span class="typed-role" id="typedRole"></span><span class="cursor-blink">|</span></p>
+            <p class="code-line"><span class="ln">4</span><span class="tok-punc">}</span><span class="tok-punc">;</span></p>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="grad-text">Md Abir Hossain</span>
+        </h1>
+        <p class="hero-subtitle">
+          4th Year CSE Undergraduate @ University of Information Technology &amp; Sciences (UITS)
+        </p>
+        <p class="hero-desc">
+          I build things with <span class="pill pill-c">C</span> <span class="pill pill-cpp">C++</span> <span class="pill pill-py">Python</span> — turning logic into working software, one compile at a time.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-code"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fa-regular fa-paper-plane"></i> Get In Touch
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: avatar + about blurb -->
+      <div class="hero-right" data-reveal>
+        <div class="avatar-wrap">
+          <div class="avatar-ring">
+            <!-- TODO: replace this placeholder image with your own photo -->
+            <img src="photo/1000035801.jpg" alt="Md Abir Hossain avatar" class="avatar-img" id="avatarImg" />
+          </div>
+          <span class="avatar-status"><span class="status-dot"></span> Open to opportunities</span>
+        </div>
+
+        <div class="hero-about-card">
+          <p class="mono-label">// about_me.txt</p>
+          <p class="hero-about-text">
+            I'm a passionate Computer Science &amp; Engineering student who loves solving problems
+            through code. Comfortable across <strong>C</strong>, <strong>C++</strong> and <strong>Python</strong>,
+            I enjoy building small tools, algorithms, and console/GUI applications while
+            constantly leveling up my fundamentals in data structures, OOP, and software design.
+            Always curious, always compiling.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="section-eyebrow">01 // who-am-i</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text" data-reveal>
+          <p>
+            I'm <strong>Md Abir Hossain</strong>, a final-year Computer Science &amp; Engineering
+            student at the <strong>University of Information Technology &amp; Sciences (UITS)</strong>.
+            My interest in programming started with C and C++, and grew into a deeper love for
+            problem-solving, algorithms, and building practical software with Python.
+          </p>
+          <p>
+            I enjoy working close to the fundamentals — memory, logic, and clean structure —
+            while also exploring how Python lets me move fast and automate ideas. Outside of
+            coursework, I like picking apart problems on judges/OJs, tinkering with small
+            projects, and steadily building a portfolio of real, working code.
+          </p>
+          
+        </div>
+
+        <div class="about-stats" data-reveal>
+          <div class="stat-card">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Languages</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">4th</span>
+            <span class="stat-label">Year, CSE</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">UITS</span>
+            <span class="stat-label">University</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Curiosity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="section-eyebrow">02 // tech-stack</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-lead">Languages I write, debug, and (mostly) get to compile on the first try.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-reveal style="--accent:#f0883e">
+          <div class="skill-icon"><i class="devicon-c-plain"></i></div>
+          <h3 class="skill-name">C</h3>
+          <p class="skill-desc">Procedural programming, memory management, data structures &amp; file handling.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" data-fill="85"></div></div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card" data-reveal style="--accent:#58a6ff">
+          <div class="skill-icon"><i class="devicon-cplusplus-plain"></i></div>
+          <h3 class="skill-name">C++</h3>
+          <p class="skill-desc">OOP, STL, DSA &amp; competitive-programming style problem solving.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" data-fill="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card" data-reveal style="--accent:#3fb950">
+          <div class="skill-icon"><i class="devicon-python-plain"></i></div>
+          <h3 class="skill-name">Python</h3>
+          <p class="skill-desc">Scripting, automation, small apps, and rapid prototyping.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" data-fill="75"></div></div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <!-- TODO: duplicate a .skill-card block above to add more languages/tools -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="section-eyebrow">03 // build-log</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-lead">Organized language-wise — filter by file type below. <em>(Demo projects — swap these for your real ones.)</em></p>
+
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all"><i class="fa-solid fa-folder-open"></i> all_files</button>
+        <button class="filter-tab" data-filter="c" style="--accent:#f0883e"><i class="devicon-c-plain"></i> main.c</button>
+        <button class="filter-tab" data-filter="cpp" style="--accent:#58a6ff"><i class="devicon-cplusplus-plain"></i> main.cpp</button>
+        <button class="filter-tab" data-filter="python" style="--accent:#3fb950"><i class="devicon-python-plain"></i> main.py</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- C PROJECT 1 -->
+        <article class="project-card" data-lang="c" style="--accent:#f0883e" data-reveal>
+          <div class="project-top">
+            <i class="devicon-c-plain project-lang-icon"></i>
+            <span class="project-tag">C</span>
+          </div>
+          <h3 class="project-title">Student Result Management System</h3>
+          <p class="project-desc">Console-based CRUD system to add, update, search and store student records using file handling and structs.</p>
+          <div class="project-stack"><span>C</span><span>File I/O</span><span>Structs</span></div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </article>
+
+        <!-- C PROJECT 2 -->
+        <article class="project-card" data-lang="c" style="--accent:#f0883e" data-reveal>
+          <div class="project-top">
+            <i class="devicon-c-plain project-lang-icon"></i>
+            <span class="project-tag">C</span>
+          </div>
+          <h3 class="project-title">Simple Library Management</h3>
+          <p class="project-desc">Manage books, members and borrow/return records from the terminal, persisted to disk with file I/O.</p>
+          <div class="project-stack"><span>C</span><span>File I/O</span><span>CLI</span></div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </article>
+
+        <!-- C++ PROJECT 1 -->
+        <article class="project-card" data-lang="cpp" style="--accent:#58a6ff" data-reveal>
+          <div class="project-top">
+            <i class="devicon-cplusplus-plain project-lang-icon"></i>
+            <span class="project-tag">C++</span>
+          </div>
+          <h3 class="project-title">Bank Management System</h3>
+          <p class="project-desc">OOP-based console app demonstrating classes, inheritance and encapsulation for account operations.</p>
+          <div class="project-stack"><span>C++</span><span>OOP</span><span>STL</span></div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </article>
+
+        <!-- C++ PROJECT 2 -->
+        <article class="project-card" data-lang="cpp" style="--accent:#58a6ff" data-reveal>
+          <div class="project-top">
+            <i class="devicon-cplusplus-plain project-lang-icon"></i>
+            <span class="project-tag">C++</span>
+          </div>
+          <h3 class="project-title">Tic Tac Toe with AI</h3>
+          <p class="project-desc">Console Tic Tac Toe game featuring an unbeatable AI opponent built with the minimax algorithm.</p>
+          <div class="project-stack"><span>C++</span><span>Minimax</span><span>Algorithms</span></div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </article>
+
+        <!-- PYTHON PROJECT 1 -->
+        <article class="project-card" data-lang="python" style="--accent:#3fb950" data-reveal>
+          <div class="project-top">
+            <i class="devicon-python-plain project-lang-icon"></i>
+            <span class="project-tag">Python</span>
+          </div>
+          <h3 class="project-title">Weather Forecast App</h3>
+          <p class="project-desc">Fetches live weather data from a public API and displays forecasts in a simple CLI/GUI interface.</p>
+          <div class="project-stack"><span>Python</span><span>API</span><span>Requests</span></div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </article>
+
+        <!-- PYTHON PROJECT 2 -->
+        <article class="project-card" data-lang="python" style="--accent:#3fb950" data-reveal>
+          <div class="project-top">
+            <i class="devicon-python-plain project-lang-icon"></i>
+            <span class="project-tag">Python</span>
+          </div>
+          <h3 class="project-title">Task Manager CLI</h3>
+          <p class="project-desc">A command-line to-do app with add/complete/delete tasks, persisted locally as JSON.</p>
+          <div class="project-stack"><span>Python</span><span>JSON</span><span>CLI</span></div>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </article>
+
+        <!-- TODO: copy an <article class="project-card"> block to add more projects.
+             Set data-lang to "c", "cpp", or "python" so filtering works. -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="section-inner">
+      <p class="section-eyebrow">04 // lets-connect</p>
+      <h2 class="section-title">Contact</h2>
+      <p class="section-lead">Have an opportunity, project idea, or just want to talk code? Reach out.</p>
+
+      <div class="contact-wrap" data-reveal>
+        <div class="contact-info">
+          <a href="mailto:abirr3870@gmail.com" class="contact-row">
+            <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+            <span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">abirr3870@gmail.com</span>
+            </span>
+          </a>
+          <a href="tel:+8801760583047" class="contact-row">
+            <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+            <span>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+880 1760 5830 47</span>
+            </span>
+          </a>
+          <a href="#" class="contact-row">
+            <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <span>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Dhaka, Bangladesh</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="contact-socials">
+          <p class="mono-label"> find_me_on</p>
+          <div class="social-icons">
+            <a href="https://github.com/abirr0/" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/abirr0/" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/AbirR0/" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/8801760583047" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://leetcode.com/u/vg8yG9Rzwt/" class="social-icon" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+          </div>
+          <!-- TODO: replace href="#" with your real profile links -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Md Abir Hossain — built with <i class="fa-solid fa-heart" style="color:#f0883e"></i> and a lot of <code>console.log()</code>.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
