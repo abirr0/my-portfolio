@@ -1,0 +1,67 @@
+.cursor-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 200px;
+  display: none;
+  overflow: visible;
+  pointer-events: none;
+  opacity: 0;
+  filter: drop-shadow(0 0 4px var(--cursor-color));
+  transform: translate3d(-50%, -50%, 0);
+  z-index: 109;
+  will-change: transform, opacity;
+}
+
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: none;
+  background: var(--cursor-color);
+  box-shadow: 0 0 9px var(--cursor-color);
+  transform: translate3d(-50%, -50%, 0);
+  pointer-events: none;
+  opacity: 0;
+  z-index: 110;
+  transition:
+    opacity 0.15s ease,
+    width 0.2s ease,
+    height 0.2s ease,
+    background-color 0.35s ease,
+    box-shadow 0.35s ease;
+  will-change: transform;
+}
+
+.cursor-dot.is-hovering {
+  width: 34px;
+  height: 34px;
+  background: color-mix(in srgb, var(--cursor-color) 28%, transparent);
+  box-shadow: 0 0 24px color-mix(in srgb, var(--cursor-color) 45%, transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cursor-trail,
+  .cursor-dot {
+    display: block;
+  }
+
+  .cursor-trail.visible,
+  .cursor-dot.visible {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-trail {
+    display: none !important;
+  }
+
+  .cursor-dot {
+    transition: none;
+  }
+}

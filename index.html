@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cursor.css">
 <style>
   html { font-size: 18px; }
 </style>
@@ -26,8 +27,8 @@
 <svg class="cursor-trail" id="cursorTrail" aria-hidden="true" viewBox="-100 -100 200 200">
   <defs>
     <linearGradient id="cursorTrailGradient" gradientUnits="userSpaceOnUse" x1="-80" y1="0" x2="0" y2="0">
-      <stop offset="0" stop-color="var(--lime)" stop-opacity="0" />
-      <stop offset="1" stop-color="var(--lime)" stop-opacity="0.8" />
+      <stop offset="0" stop-color="var(--cursor-color)" stop-opacity="0" />
+      <stop offset="1" stop-color="var(--cursor-color)" stop-opacity="0.8" />
     </linearGradient>
   </defs>
   <path id="cursorTrailPath" d="M 0 0" fill="none" stroke="url(#cursorTrailGradient)" stroke-width="2.5" stroke-linecap="round" />
@@ -46,7 +47,7 @@
       <a href="#skills" class="nav-link" data-nav>skills</a>
       <a href="#projects" class="nav-link" data-nav>projects</a>
       <a href="#contact" class="nav-link" data-nav>contact</a>
-      <a href="advance%20portfolio/" class="nav-link">animated portfolio </a>
+      <a href="animated%20portfolio/" class="nav-link">animated portfolio</a>
     </nav>
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to day mode" aria-pressed="false" title="Switch to day mode">
       <i class="fa-solid fa-sun theme-icon theme-icon-day" aria-hidden="true"></i>
@@ -329,7 +330,11 @@
             <a href="https://www.linkedin.com/in/abirr0/" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             <a href="https://www.facebook.com/AbirR0/" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="https://wa.me/8801760583047" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            <a href="https://leetcode.com/u/vg8yG9Rzwt/" class="social-icon" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+            <a href="https://codeforces.com/profile/ABIRR96" class="social-icon" aria-label="Codeforces">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor">
+                <path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.673 21 0 20.328 0 19.5V9c0-.828.673-1.5 1.5-1.5h3zm9-4.5c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.827 0-1.5-.672-1.5-1.5v-15c0-.828.673-1.5 1.5-1.5h3zm9 7.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z" />
+              </svg>
+            </a>
           </div>
           <!-- TODO: replace href="#" with your real profile links -->
         </div>
@@ -373,6 +378,7 @@
   <p>© <span id="year"></span> Md Abir Hossain — built with <i class="fa-solid fa-heart" style="color:#f0883e"></i> and a lot of <code>console.log()</code>.</p>
 </footer>
 
+<script src="cursor.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

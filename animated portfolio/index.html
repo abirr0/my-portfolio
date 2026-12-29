@@ -13,8 +13,26 @@
       rel="stylesheet"
     >
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../cursor.css">
   </head>
   <body>
+    <svg class="cursor-trail" id="cursorTrail" aria-hidden="true" viewBox="-100 -100 200 200">
+      <defs>
+        <linearGradient id="cursorTrailGradient" gradientUnits="userSpaceOnUse" x1="-80" y1="0" x2="0" y2="0">
+          <stop offset="0" stop-color="var(--cursor-color)" stop-opacity="0"></stop>
+          <stop offset="1" stop-color="var(--cursor-color)" stop-opacity="0.8"></stop>
+        </linearGradient>
+      </defs>
+      <path
+        id="cursorTrailPath"
+        d="M 0 0"
+        fill="none"
+        stroke="url(#cursorTrailGradient)"
+        stroke-width="2.5"
+        stroke-linecap="round"
+      ></path>
+    </svg>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
     <div class="stars"></div>
     <nav>
       <button
@@ -184,6 +202,7 @@
     </section>
 
     <div id="page" role="dialog" aria-modal="true" hidden></div>
+    <script src="../cursor.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

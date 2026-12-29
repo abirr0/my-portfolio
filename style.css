@@ -14,6 +14,7 @@
   --mobile-nav-bg: rgba(10,14,20,0.98);
   --editor-header: #0d131c;
   --lime: #beff30;
+  --cursor-color: var(--lime);
   --hero-halo: rgba(63,185,80,0.10);
 
   --accent-blue: #58a6ff;   /* C++ */
@@ -77,58 +78,6 @@ body::before{
 
 @media (prefers-reduced-motion: reduce){
   *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; }
-}
-
-/* =========================================================
-   CUSTOM CURSOR
-========================================================= */
-.cursor-trail{
-  position:fixed;
-  top:0;
-  left:0;
-  width:200px;
-  height:200px;
-  display:none;
-  overflow:visible;
-  pointer-events:none;
-  opacity:0;
-  filter:drop-shadow(0 0 4px var(--lime));
-  transform:translate3d(-50%,-50%,0);
-  z-index:109;
-  will-change:transform, opacity;
-}
-.cursor-dot{
-  position:fixed;
-  top:0;
-  left:0;
-  width:10px;
-  height:10px;
-  border-radius:50%;
-  display:none;
-  background:var(--lime);
-  box-shadow:0 0 9px var(--lime);
-  transform:translate3d(-50%,-50%,0);
-  pointer-events:none;
-  opacity:0;
-  z-index:110;
-  transition:opacity 0.15s ease, width 0.2s ease, height 0.2s ease, background-color var(--transition), box-shadow var(--transition);
-  will-change:transform;
-}
-.cursor-dot.is-hovering{
-  width:34px;
-  height:34px;
-  background:color-mix(in srgb, var(--lime) 28%, transparent);
-  box-shadow:0 0 24px color-mix(in srgb, var(--lime) 45%, transparent);
-}
-@media (hover:hover) and (pointer:fine){
-  .cursor-trail,
-  .cursor-dot{ display:block; }
-  .cursor-trail.visible{ opacity:1; }
-  .cursor-dot.visible{ opacity:1; }
-}
-@media (prefers-reduced-motion: reduce){
-  .cursor-trail{ display:none !important; }
-  .cursor-dot{ transition:none; }
 }
 
 /* =========================================================
