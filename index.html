@@ -22,8 +22,17 @@
 </head>
 <body>
 
-<!-- Custom animated cursor glow -->
-<div class="cursor-glow" id="cursorGlow"></div>
+<!-- Custom animated cursor -->
+<svg class="cursor-trail" id="cursorTrail" aria-hidden="true" viewBox="-100 -100 200 200">
+  <defs>
+    <linearGradient id="cursorTrailGradient" gradientUnits="userSpaceOnUse" x1="-80" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="var(--lime)" stop-opacity="0" />
+      <stop offset="1" stop-color="var(--lime)" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <path id="cursorTrailPath" d="M 0 0" fill="none" stroke="url(#cursorTrailGradient)" stroke-width="2.5" stroke-linecap="round" />
+</svg>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
@@ -37,7 +46,12 @@
       <a href="#skills" class="nav-link" data-nav>skills</a>
       <a href="#projects" class="nav-link" data-nav>projects</a>
       <a href="#contact" class="nav-link" data-nav>contact</a>
+      <a href="advance%20portfolio/" class="nav-link">animated portfolio </a>
     </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to day mode" aria-pressed="false" title="Switch to day mode">
+      <i class="fa-solid fa-sun theme-icon theme-icon-day" aria-hidden="true"></i>
+      <i class="fa-solid fa-moon theme-icon theme-icon-night" aria-hidden="true"></i>
+    </button>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
       <span></span><span></span><span></span>
     </button>
@@ -94,13 +108,13 @@
         <div class="avatar-wrap">
           <div class="avatar-ring">
             <!-- TODO: replace this placeholder image with your own photo -->
-            <img src="photo/1000035801.jpg" alt="Md Abir Hossain avatar" class="avatar-img" id="avatarImg" />
+            <img src="/photo/profile.jpg" alt="Md Abir Hossain avatar" class="avatar-img" id="avatarImg" />
           </div>
           <span class="avatar-status"><span class="status-dot"></span> Open to opportunities</span>
         </div>
 
         <div class="hero-about-card">
-          <p class="mono-label">// about_me.txt</p>
+          <p class="mono-label">about_me</p>
           <p class="hero-about-text">
             I'm a passionate Computer Science &amp; Engineering student who loves solving problems
             through code. Comfortable across <strong>C</strong>, <strong>C++</strong> and <strong>Python</strong>,
@@ -121,24 +135,23 @@
   <!-- ============ ABOUT ============ -->
   <section class="section" id="about">
     <div class="section-inner">
-      <p class="section-eyebrow">01 // who-am-i</p>
+      <p class="section-eyebrow">who-am-i</p>
       <h2 class="section-title">About Me</h2>
 
       <div class="about-grid">
         <div class="about-text" data-reveal>
           <p>
-            I'm <strong>Md Abir Hossain</strong>, a final-year Computer Science &amp; Engineering
-            student at the <strong>University of Information Technology &amp; Sciences (UITS)</strong>.
-            My interest in programming started with C and C++, and grew into a deeper love for
-            problem-solving, algorithms, and building practical software with Python.
+            I'm <strong>Md Abir Hossain</strong>, a Computer Science &amp; Engineering student at
+            the <strong>University of Information Technology &amp; Sciences (UITS)</strong>. I build
+            full-stack web apps, Bangla and English AI tools, and IoT systems, and I'm looking for
+            a software engineering role or internship.
           </p>
           <p>
-            I enjoy working close to the fundamentals — memory, logic, and clean structure —
-            while also exploring how Python lets me move fast and automate ideas. Outside of
-            coursework, I like picking apart problems on judges/OJs, tinkering with small
-            projects, and steadily building a portfolio of real, working code.
+            I'm completing my BSc in CSE (2023–2027; CGPA 3.4/4.0, ongoing). I was a finalist at
+            the International AI Builders Congress 2026 and a prize winner at Build with AI Hack
+            Day. I enjoy leading teams, solving problems, and communicating clearly in Bangla
+            and English.
           </p>
-          
         </div>
 
         <div class="about-stats" data-reveal>
@@ -155,8 +168,12 @@
             <span class="stat-label">University</span>
           </div>
           <div class="stat-card">
-            <span class="stat-num">∞</span>
-            <span class="stat-label">Curiosity</span>
+            <span class="stat-num">AI + IoT</span>
+            <span class="stat-label">Project areas</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">EN / BN</span>
+            <span class="stat-label">Languages</span>
           </div>
         </div>
       </div>
@@ -166,7 +183,7 @@
   <!-- ============ SKILLS ============ -->
   <section class="section section-alt" id="skills">
     <div class="section-inner">
-      <p class="section-eyebrow">02 // tech-stack</p>
+      <p class="section-eyebrow">Tech-Stack</p>
       <h2 class="section-title">Skills</h2>
       <p class="section-lead">Languages I write, debug, and (mostly) get to compile on the first try.</p>
 
@@ -204,111 +221,71 @@
   <!-- ============ PROJECTS ============ -->
   <section class="section" id="projects">
     <div class="section-inner">
-      <p class="section-eyebrow">03 // build-log</p>
+      <p class="section-eyebrow">build-log</p>
       <h2 class="section-title">Projects</h2>
-      <p class="section-lead">Organized language-wise — filter by file type below. <em>(Demo projects — swap these for your real ones.)</em></p>
+      <p class="section-lead">A selection of my AI, IoT, and web development projects.</p>
 
       <div class="filter-tabs" id="filterTabs">
-        <button class="filter-tab active" data-filter="all"><i class="fa-solid fa-folder-open"></i> all_files</button>
-        <button class="filter-tab" data-filter="c" style="--accent:#f0883e"><i class="devicon-c-plain"></i> main.c</button>
-        <button class="filter-tab" data-filter="cpp" style="--accent:#58a6ff"><i class="devicon-cplusplus-plain"></i> main.cpp</button>
-        <button class="filter-tab" data-filter="python" style="--accent:#3fb950"><i class="devicon-python-plain"></i> main.py</button>
+        <button class="filter-tab active" data-filter="all"><i class="fa-solid fa-folder-open"></i> all_projects</button>
+        <button class="filter-tab" data-filter="ai" style="--accent:#3fb950"><i class="fa-solid fa-brain"></i> AI &amp; ML</button>
+        <button class="filter-tab" data-filter="iot" style="--accent:#f0883e"><i class="fa-solid fa-microchip"></i> IoT</button>
+        <button class="filter-tab" data-filter="web" style="--accent:#58a6ff"><i class="fa-solid fa-globe"></i> Web</button>
       </div>
 
       <div class="projects-grid" id="projectsGrid">
 
-        <!-- C PROJECT 1 -->
-        <article class="project-card" data-lang="c" style="--accent:#f0883e" data-reveal>
+        <article class="project-card" data-lang="ai" style="--accent:#3fb950" data-reveal>
           <div class="project-top">
-            <i class="devicon-c-plain project-lang-icon"></i>
-            <span class="project-tag">C</span>
+            <i class="fa-solid fa-brain project-lang-icon"></i>
+            <span class="project-tag">AI</span>
           </div>
-          <h3 class="project-title">Student Result Management System</h3>
-          <p class="project-desc">Console-based CRUD system to add, update, search and store student records using file handling and structs.</p>
-          <div class="project-stack"><span>C</span><span>File I/O</span><span>Structs</span></div>
+          <h3 class="project-title">Health Sphere AI</h3>
+          <p class="project-desc">An AI healthcare solution for accessible user support. Finalist at the International AI Builders Congress 2026 with Team_Aphelion.</p>
+          <div class="project-stack"><span>AI</span><span>Healthcare</span><span>Team project</span></div>
+        </article>
+
+        <article class="project-card" data-lang="ai" style="--accent:#3fb950" data-reveal>
+          <div class="project-top">
+            <i class="fa-solid fa-brain project-lang-icon"></i>
+            <span class="project-tag">AI</span>
+          </div>
+          <h3 class="project-title">Project Noor</h3>
+          <p class="project-desc">Co-developed an anonymous Bangla and English AI companion with a privacy-first design.</p>
+          <div class="project-stack"><span>AI</span><span>Bangla + English</span><span>Privacy</span></div>
           <div class="project-links">
-            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
-            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            <a href="https://noor-x5ef.onrender.com" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live app</a>
           </div>
         </article>
 
-        <!-- C PROJECT 2 -->
-        <article class="project-card" data-lang="c" style="--accent:#f0883e" data-reveal>
+        <article class="project-card" data-lang="iot" style="--accent:#f0883e" data-reveal>
           <div class="project-top">
-            <i class="devicon-c-plain project-lang-icon"></i>
-            <span class="project-tag">C</span>
+            <i class="fa-solid fa-microchip project-lang-icon"></i>
+            <span class="project-tag">IoT + ML</span>
           </div>
-          <h3 class="project-title">Simple Library Management</h3>
-          <p class="project-desc">Manage books, members and borrow/return records from the terminal, persisted to disk with file I/O.</p>
-          <div class="project-stack"><span>C</span><span>File I/O</span><span>CLI</span></div>
-          <div class="project-links">
-            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
-            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-          </div>
+          <h3 class="project-title">JOLODHAR</h3>
+          <p class="project-desc">Led a team of four building smart drain monitoring and waterlogging prediction using 12 years of NASA climate data across 38 districts.</p>
+          <div class="project-stack"><span>ESP32</span><span>LoRa</span><span>Machine learning</span></div>
         </article>
 
-        <!-- C++ PROJECT 1 -->
-        <article class="project-card" data-lang="cpp" style="--accent:#58a6ff" data-reveal>
+        <article class="project-card" data-lang="ai" style="--accent:#3fb950" data-reveal>
           <div class="project-top">
-            <i class="devicon-cplusplus-plain project-lang-icon"></i>
-            <span class="project-tag">C++</span>
+            <i class="fa-solid fa-brain project-lang-icon"></i>
+            <span class="project-tag">AI</span>
           </div>
-          <h3 class="project-title">Bank Management System</h3>
-          <p class="project-desc">OOP-based console app demonstrating classes, inheritance and encapsulation for account operations.</p>
-          <div class="project-stack"><span>C++</span><span>OOP</span><span>STL</span></div>
-          <div class="project-links">
-            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
-            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-          </div>
+          <h3 class="project-title">Edupath AI</h3>
+          <p class="project-desc">A personalised learning pathway prototype built in 24 hours; prize winner at Build with AI Hack Day.</p>
+          <div class="project-stack"><span>AI</span><span>Education</span><span>Prototype</span></div>
         </article>
 
-        <!-- C++ PROJECT 2 -->
-        <article class="project-card" data-lang="cpp" style="--accent:#58a6ff" data-reveal>
+        <article class="project-card" data-lang="web" style="--accent:#58a6ff" data-reveal>
           <div class="project-top">
-            <i class="devicon-cplusplus-plain project-lang-icon"></i>
-            <span class="project-tag">C++</span>
+            <i class="fa-solid fa-globe project-lang-icon"></i>
+            <span class="project-tag">Web</span>
           </div>
-          <h3 class="project-title">Tic Tac Toe with AI</h3>
-          <p class="project-desc">Console Tic Tac Toe game featuring an unbeatable AI opponent built with the minimax algorithm.</p>
-          <div class="project-stack"><span>C++</span><span>Minimax</span><span>Algorithms</span></div>
-          <div class="project-links">
-            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
-            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-          </div>
+          <h3 class="project-title">Online Voting System</h3>
+          <p class="project-desc">A secure PHP and MySQL voting platform deployed on a Linux VPS for faculty demonstration.</p>
+          <div class="project-stack"><span>PHP</span><span>MySQL</span><span>Linux VPS</span></div>
         </article>
-
-        <!-- PYTHON PROJECT 1 -->
-        <article class="project-card" data-lang="python" style="--accent:#3fb950" data-reveal>
-          <div class="project-top">
-            <i class="devicon-python-plain project-lang-icon"></i>
-            <span class="project-tag">Python</span>
-          </div>
-          <h3 class="project-title">Weather Forecast App</h3>
-          <p class="project-desc">Fetches live weather data from a public API and displays forecasts in a simple CLI/GUI interface.</p>
-          <div class="project-stack"><span>Python</span><span>API</span><span>Requests</span></div>
-          <div class="project-links">
-            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
-            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-          </div>
-        </article>
-
-        <!-- PYTHON PROJECT 2 -->
-        <article class="project-card" data-lang="python" style="--accent:#3fb950" data-reveal>
-          <div class="project-top">
-            <i class="devicon-python-plain project-lang-icon"></i>
-            <span class="project-tag">Python</span>
-          </div>
-          <h3 class="project-title">Task Manager CLI</h3>
-          <p class="project-desc">A command-line to-do app with add/complete/delete tasks, persisted locally as JSON.</p>
-          <div class="project-stack"><span>Python</span><span>JSON</span><span>CLI</span></div>
-          <div class="project-links">
-            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
-            <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-          </div>
-        </article>
-
-        <!-- TODO: copy an <article class="project-card"> block to add more projects.
-             Set data-lang to "c", "cpp", or "python" so filtering works. -->
       </div>
     </div>
   </section>
@@ -316,7 +293,7 @@
   <!-- ============ CONTACT ============ -->
   <section class="section section-alt" id="contact">
     <div class="section-inner">
-      <p class="section-eyebrow">04 // lets-connect</p>
+      <p class="section-eyebrow">lets-connect</p>
       <h2 class="section-title">Contact</h2>
       <p class="section-lead">Have an opportunity, project idea, or just want to talk code? Reach out.</p>
 
@@ -357,6 +334,36 @@
           <!-- TODO: replace href="#" with your real profile links -->
         </div>
       </div>
+
+      <form class="contact-form" action="https://formsubmit.co/abirr3870@gmail.com" method="POST">
+        <h3>Send me a message</h3>
+        <p class="contact-form-note">
+          This form is delivered through FormSubmit. You can also email me directly using the
+          address above.
+        </p>
+        <input type="hidden" name="_subject" value="New message from my portfolio">
+        <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <div class="contact-field">
+          <label for="contactName">Your name</label>
+          <input id="contactName" type="text" name="name" autocomplete="name" maxlength="100" required>
+        </div>
+        <div class="contact-field">
+          <label for="contactEmail">Your email</label>
+          <input id="contactEmail" type="email" name="email" autocomplete="email" maxlength="254" required>
+        </div>
+        <div class="contact-field contact-field-wide">
+          <label for="contactPhone">Mobile number (optional)</label>
+          <input id="contactPhone" type="tel" name="phone" autocomplete="tel" maxlength="30">
+        </div>
+        <div class="contact-field contact-field-wide">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" rows="6" maxlength="5000" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+      <a class="btn btn-ghost" href="mailto:abirr3870@gmail.com">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me directly
+      </a>
     </div>
   </section>
 

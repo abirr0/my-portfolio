@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Md Abir Hossain | Portfolio</title>
+    <meta
+      name="claude:search"
+      content="Hand-drawn portfolio website of Md Abir Hossain, a computer science undergraduate. Visitors open a sketched front door, then scroll through a project gallery, a skills studio, a sky with his story and a sea of contact signposts."
+    >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@700&family=Patrick+Hand&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="stars"></div>
+    <nav>
+      <button
+        class="box"
+        id="mode"
+        style="font: inherit; font-size: 1rem; color: inherit; cursor: pointer; padding: 0 0.6rem"
+      ></button>
+      <a class="box" href="../index.html">Static portfolio</a>
+      <a class="box" href="#home">Door</a>
+      <a class="box" href="#work">Projects</a>
+      <a class="box" href="#studio">Skills</a>
+      <a class="box" href="#sky">About</a>
+      <a class="box" href="#sea">Contact</a>
+    </nav>
+
+    <section id="home">
+      <div class="orb"></div>
+      <div class="puff" style="top: 110px"></div>
+      <div class="puff" style="top: 230px; animation-delay: -18s; animation-duration: 52s"></div>
+      <div class="puff" style="top: 60px; animation-delay: -30s"></div>
+      <div class="sign">PORTFOLIO</div>
+      <div class="frame">
+        <button class="door" aria-label="Open the door and enter">
+          <span class="leaf">
+            <i>Py</i>
+            <i>C++</i>
+            <i>PHP</i>
+          </span>
+          <span class="leaf">
+            <i>JS</i>
+            <i>AI</i>
+            <i>IoT</i>
+          </span>
+        </button>
+      </div>
+      <div class="floor">Tap the door to come in</div>
+    </section>
+
+    <section id="hall">
+      <div class="bulbs">
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+      </div>
+      <img class="me" alt="Md Abir Hossain" src="../photo/profile.jpg">
+      <h1>Md Abir Hossain</h1>
+      <p>‹ CSE undergraduate and developer /›</p>
+      <p style="max-width: 560px">
+        I build full-stack web apps, Bangla and English AI tools, and IoT systems. I’m looking for a
+        software engineering role or internship.
+      </p>
+    </section>
+
+    <section id="work">
+      <div class="pin">
+        <div class="bulbs">
+          <i class="bulb"></i>
+          <i class="bulb"></i>
+          <i class="bulb"></i>
+        </div>
+        <h2>The gallery</h2>
+        <div class="line" id="proj"></div>
+        <p class="hint">Keep scrolling to walk along the line</p>
+      </div>
+    </section>
+
+    <section id="studio">
+      <div class="side">
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+      </div>
+      <div class="bulbs">
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+      </div>
+      <h2>The studio</h2>
+      <div class="tvs" id="skills"></div>
+    </section>
+
+    <section id="sky">
+      <div class="side">
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+      </div>
+      <div class="bulbs">
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+        <i class="bulb"></i>
+      </div>
+      <h2>Above the clouds</h2>
+      <div class="cloud">
+        <h3>Education</h3>
+        <p>
+          BSc in Computer Science and Engineering, 
+          <br>University of Information Technology &amp;
+          Sciences (UITS), 2023–2027. <br> CGPA 3.4 / 4.0, ongoing.
+        </p>
+        
+      </div>
+      <div class="cloud">
+        <h3>Awards and certificates</h3>
+        <p>
+          Finalist, International AI Builders Congress 2026, from 1,124 teams.<br>
+          Prize winner, Build with AI Hack Day (Google x MLH x UITS), May 2026.<br>
+          NASA Space Apps Challenge 2026, as a team leader  certificate.<br>
+          Cisco certification in Computer Network Security.
+        </p>
+      </div>
+      <div class="cloud">
+        <h3>How I work</h3>
+        <p>
+          I’m collaborative and adaptable. I lead teams, manage projects and time effectively,
+          communicate clearly, and approach challenges with critical thinking. I work in both
+          Bangla and English.
+        </p>
+      </div>
+    </section>
+
+    <section id="sea">
+      <h2>Say hello</h2>
+      <div class="posts">
+        <a class="sign" href="https://github.com/abirr0/" target="_blank" rel="noopener">GitHub</a>
+        <a class="sign" href="https://linkedin.com/in/abirr0/" target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+        <a class="sign" href="mailto:abirr3870@gmail.com">Email me directly</a>
+      </div>
+      <form class="message-form" action="https://formsubmit.co/abirr3870@gmail.com" method="POST">
+        <h3>Send me a message</h3>
+        <p class="message-form-note">
+          This form is delivered through FormSubmit. You can also email me directly at
+          <a href="mailto:abirr3870@gmail.com">abirr3870@gmail.com</a>.
+        </p>
+        <input type="hidden" name="_subject" value="New message from my portfolio">
+        <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <div class="message-fields">
+          <label class="message-field">
+            Your name
+            <input type="text" name="name" autocomplete="name" maxlength="100" required>
+          </label>
+          <label class="message-field">
+            Your email
+            <input type="email" name="email" autocomplete="email" maxlength="254" required>
+          </label>
+          <label class="message-field message-field-wide">
+            Mobile number (optional)
+            <input type="tel" name="phone" autocomplete="tel" maxlength="30">
+          </label>
+          <label class="message-field message-field-wide">
+            Message
+            <textarea name="message" rows="6" maxlength="5000" required></textarea>
+          </label>
+        </div>
+        <button class="message-submit" type="submit">Send message</button>
+      </form>
+      <p>abirr3870@gmail.com<br>Dhaka, Bangladesh</p>
+      <div class="pier"></div>
+    </section>
+
+    <div id="page" role="dialog" aria-modal="true" hidden></div>
+    <script src="script.js"></script>
+  </body>
+</html>
